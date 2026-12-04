@@ -1,1 +1,14 @@
-OK audio/tmp/dumpling.pdf 14002393
+OK img/ponyhof_src/cover.png 7228715
+OK img/ponyhof_src/leni.png 2085360
+OK img/ponyhof_src/paula.png 2000979
+OK img/ponyhof_src/tom.png 2136816
+OK img/ponyhof_src/flocke.png 1484325
+OK img/ponyhof_src/minka.png 1765170
+OK img/ponyhof_src/sheet_stall.png 3978810
+OK img/ponyhof_src/sheet_futter.png 3485494
+OK img/ponyhof_src/pony_line.png 2139928
+OK img/ponyhof_src/fohlen.png 3815467
+OK img/ponyhof_src/sattelkammer.png 1702637
+OK img/ponyhof_src/putzkasten.png 1263031
+OK img/ponyhof_src/ablauf.png 2347481
+OK img/ponyhof_src/gangarten.png 1418304
