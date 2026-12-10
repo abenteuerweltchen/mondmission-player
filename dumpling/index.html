@@ -292,9 +292,9 @@ function confetti(){
 
 /* ===== Seiten ===== */
 function coverText(){
-  const g = order && order.g==="w" ? "Meisterdetektivin" : "Meisterdetektiv";
+  const g = order && order.g==="w" ? "Meisterdetektivin" : order && order.g==="p" ? "die Meisterdetektive" : order && order.g==="f" ? "" : "Meisterdetektiv";
   if(!(order && order.name)) return "<span>Ein Fall für Meisterdetektive</span>";
-  return "<span>Ein Fall für "+g+"</span><br><span>"+esc(order.name)+"</span>";
+  return "<span>Ein Fall für"+(g ? " "+g : "")+"</span><br><span>"+esc(order.name)+"</span>";
 }
 function fitCover(){ const el=document.getElementById("cvn"); if(!el) return; el.style.transform="none";
   const w=Math.max(0,...[...el.querySelectorAll("span")].map(x=>x.getBoundingClientRect().width));
